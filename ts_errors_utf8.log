@@ -1,0 +1,45 @@
+﻿.next/types/app/api/uploadthing/core/route.ts(12,13): error TS2344: Type 'OmitWithTag<typeof import("C:/affankhan/nexus-commerce/app/api/uploadthing/core/route"), "GET" | "POST" | "config" | "generateStaticParams" | "revalidate" | "dynamic" | "dynamicParams" | ... 8 more ... | "PATCH", "">' does not satisfy the constraint '{ [x: string]: never; }'.
+  Property 'ourFileRouter' is incompatible with index signature.
+    Type '{ imageUploader: FileRoute<{ input: undefined; output: { url: any; }; errorShape: Json; }>; }' is not assignable to type 'never'.
+app/admin/[slug]/layout.tsx(21,53): error TS2339: Property 'role' does not exist on type 'User'.
+app/api/inventory/route.ts(16,71): error TS2339: Property 'tenantId' does not exist on type 'User'.
+app/api/inventory/route.ts(38,35): error TS2339: Property 'tenantId' does not exist on type 'User'.
+app/page.tsx(8,22): error TS2339: Property 'tenantId' does not exist on type 'User'.
+app/pos/[slug]/layout.tsx(19,20): error TS2339: Property 'role' does not exist on type 'User'.
+app/pos/[slug]/receipt/[orderId]/page.tsx(50,45): error TS2339: Property '_id' does not exist on type '(FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })[] | (FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })'.
+  Property '_id' does not exist on type '(FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })[]'.
+app/store/[slug]/cart/page.tsx(51,29): error TS2322: Type '{ tenantSlug: string; showCheckoutButton: boolean; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'tenantSlug' does not exist on type 'IntrinsicAttributes'.
+app/store/[slug]/checkout/page.tsx(77,29): error TS2322: Type '{ tenantSlug: string; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'tenantSlug' does not exist on type 'IntrinsicAttributes'.
+app/store/[slug]/layout.tsx(25,25): error TS2322: Type '{ storeName: any; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'storeName' does not exist on type 'IntrinsicAttributes'.
+app/store/[slug]/layout.tsx(29,25): error TS2322: Type '{ storeName: any; }' is not assignable to type 'IntrinsicAttributes'.
+  Property 'storeName' does not exist on type 'IntrinsicAttributes'.
+app/store/[slug]/page.tsx(20,20): error TS2352: Conversion of type '{ id: any; _id: unknown; __v: number; }[]' to type 'Product[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ id: any; _id: unknown; __v: number; }' is missing the following properties from type 'Product': name, slug, description, price, and 6 more.
+app/store/[slug]/page.tsx(22,9): error TS18046: 'doc._id' is of type 'unknown'.
+app/store/[slug]/page.tsx(28,9): error TS2322: Type '{ title: string; subtitle: string; ctaText: string; ctaLink: string; }' is not assignable to type 'IntrinsicAttributes & HeroBannerProps'.
+  Property 'title' does not exist on type 'IntrinsicAttributes & HeroBannerProps'.
+app/store/[slug]/products/[productId]/page.tsx(29,44): error TS2339: Property '_id' does not exist on type '(FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })[] | (FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })'.
+  Property '_id' does not exist on type '(FlattenMaps<any> & Required<{ _id: unknown; }> & { __v: number; })[]'.
+app/store/[slug]/products/[productId]/page.tsx(34,10): error TS2741: Property 'altPrefix' is missing in type '{ images: string[]; }' but required in type 'ProductImageGalleryProps'.
+app/store/[slug]/products/page.tsx(20,20): error TS2352: Conversion of type '{ id: any; _id: unknown; __v: number; }[]' to type 'Product[]' may be a mistake because neither type sufficiently overlaps with the other. If this was intentional, convert the expression to 'unknown' first.
+  Type '{ id: any; _id: unknown; __v: number; }' is missing the following properties from type 'Product': name, slug, description, price, and 6 more.
+app/store/[slug]/products/page.tsx(37,27): error TS2322: Type '{ id: any; name: any; slug: any; }[]' is not assignable to type 'Category[]'.
+  Type '{ id: any; name: any; slug: any; }' is missing the following properties from type 'Category': tenantId, productCount
+components/admin/ProductForm.tsx(219,26): error TS2304: Cannot find name 'Switch'.
+components/layout/ThemeProvider.tsx(5,41): error TS2307: Cannot find module 'next-themes/dist/types' or its corresponding type declarations.
+lib/auth.ts(5,16): error TS2305: Module '"@/models/User"' has no exported member 'Tenant'.
+scripts/seed.ts(8,20): error TS2307: Cannot find module 'dotenv' or its corresponding type declarations.
+store/cartStore.ts(32,95): error TS2339: Property '_id' does not exist on type 'Product'.
+store/cartStore.ts(36,44): error TS2339: Property '_id' does not exist on type 'Product'.
+store/cartStore.ts(36,76): error TS2339: Property '_id' does not exist on type 'Product'.
+store/cartStore.ts(47,69): error TS2339: Property '_id' does not exist on type 'Product'.
+store/cartStore.ts(53,40): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(28,77): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(28,109): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(32,40): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(32,72): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(43,65): error TS2339: Property '_id' does not exist on type 'Product'.
+store/posStore.ts(53,36): error TS2339: Property '_id' does not exist on type 'Product'.

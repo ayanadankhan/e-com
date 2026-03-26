@@ -1,0 +1,148 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ========== 60% → BASE (Neutral UI) ========== */
+    --background: 210 20% 98%;
+    --foreground: 222 25% 12%;
+
+    /* ========== 30% → SURFACE (Cards / Sections) ========== */
+    --card: 210 20% 96%;
+    --card-foreground: 222 25% 12%;
+
+    --secondary: 210 16% 90%;
+    --secondary-foreground: 222 20% 20%;
+
+    --muted: 210 16% 92%;
+    --muted-foreground: 215 12% 45%;
+
+    --border: 210 16% 85%;
+    --input: 210 16% 85%;
+
+    /* ========== 10% → ACCENT (Primary Brand) ========== */
+    --primary: 250 85% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --accent: 250 85% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    /* ========== SYSTEM COLORS ========== */
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 25% 12%;
+
+    --ring: 250 85% 60%;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* 60% */
+    --background: 222 30% 6%;
+    --foreground: 210 20% 96%;
+
+    /* 30% */
+    --card: 222 25% 10%;
+    --card-foreground: 210 20% 96%;
+
+    --secondary: 222 20% 14%;
+    --secondary-foreground: 210 20% 90%;
+
+    --muted: 222 20% 14%;
+    --muted-foreground: 215 15% 65%;
+
+    --border: 222 20% 16%;
+    --input: 222 20% 16%;
+
+    /* 10% */
+    --primary: 250 85% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --accent: 250 85% 65%;
+    --accent-foreground: 0 0% 100%;
+
+    /* system */
+    --destructive: 0 65% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --popover: 222 25% 10%;
+    --popover-foreground: 210 20% 96%;
+
+    --ring: 250 85% 65%;
+  }
+
+  /* ================= THEMES ================= */
+
+  /* 🌑 Midnight Pro (SaaS / Dev tools) */
+  .theme-midnight {
+    --background: 230 25% 7%;
+    --card: 230 20% 12%;
+    --secondary: 230 18% 16%;
+
+    --primary: 260 90% 65%;
+    --accent: 260 90% 65%;
+
+    --foreground: 210 20% 96%;
+  }
+
+  /* 🌿 Forest Modern (Eco / Finance / Calm apps) */
+  .theme-forest {
+    --background: 150 18% 8%;
+    --card: 150 15% 12%;
+    --secondary: 150 12% 18%;
+
+    --primary: 155 70% 42%;
+    --accent: 155 70% 42%;
+
+    --foreground: 140 25% 95%;
+  }
+
+  /* 🌸 Rose Minimal (Branding / Lifestyle) */
+  .theme-rose {
+    --background: 340 25% 97%;
+    --card: 340 20% 94%;
+    --secondary: 340 15% 88%;
+
+    --primary: 340 75% 55%;
+    --accent: 340 75% 55%;
+
+    --foreground: 340 30% 15%;
+  }
+
+  /* 🌊 Ocean Clean (Fintech / Dashboard) */
+  .theme-ocean {
+    --background: 200 30% 97%;
+    --card: 200 25% 94%;
+    --secondary: 200 20% 88%;
+
+    --primary: 200 85% 45%;
+    --accent: 200 85% 45%;
+
+    --foreground: 200 40% 15%;
+  }
+
+  /* 🌇 Sunset Premium (Creative / Agencies) */
+  .theme-sunset {
+    --background: 20 25% 8%;
+    --card: 20 20% 12%;
+    --secondary: 20 15% 18%;
+
+    --primary: 25 90% 55%;
+    --accent: 25 90% 55%;
+
+    --foreground: 25 30% 95%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
